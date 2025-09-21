@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+CURRENT_SCRIPT_PATH="${BASH_SOURCE[0]}"
+PLUGIN_DIR=$(dirname "$(dirname "${CURRENT_SCRIPT_PATH}")")
+
+# shellcheck source=./lib/utils.bash
+source "${PLUGIN_DIR}/lib/utils.bash"
+
+latest_stable
